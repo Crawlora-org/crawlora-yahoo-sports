@@ -1,4 +1,6 @@
-use crawlora_yahoo_sports::{Client, YahooSportsDropdownCatalogParams, ModelYahoosportsDropdownCatalogResponseDoc};
+use crawlora_yahoo_sports::{
+    Client, ModelYahoosportsDropdownCatalogResponseDoc, YahooSportsDropdownCatalogParams,
+};
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {

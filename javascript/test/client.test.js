@@ -12,9 +12,9 @@ const json = (data, status = 200, headers = {}) => new Response(JSON.stringify(d
 test("exports only this platform and exposes direct and grouped methods", async () => {
   const client = new YahooSportsClient({ apiKey: "test-key", fetch: async () => json({ ok: true }) });
   assert.equal(operationCount, Object.keys(operations).length);
-  assert.deepEqual(Object.keys(groups), ["yahoo-sports"]);
+  assert.deepEqual(Object.keys(groups), ["yahooSports"]);
   assert.equal(typeof client["collegeRankings"], "function");
-  assert.equal(typeof client["yahoo-sports"]["collegeRankings"], "function");
+  assert.equal(typeof client["yahooSports"]["collegeRankings"], "function");
 });
 
 test("serializes required query/path values, adds API key and platform User-Agent", async () => {
