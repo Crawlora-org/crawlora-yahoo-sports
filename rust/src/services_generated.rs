@@ -438,104 +438,206 @@ impl YahooSportsApi {
         &self,
         params: YahooSportsCollegeRankingsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-college-rankings", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-college-rankings",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn draft(&self, params: YahooSportsDraftParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-draft", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-draft",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn dropdown_catalog(
         &self,
         params: YahooSportsDropdownCatalogParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-dropdown-catalog", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-dropdown-catalog",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn game(&self, params: YahooSportsGameParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-game", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-game",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn golf_leaderboard(
         &self,
         params: YahooSportsGolfLeaderboardParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-golf-leaderboard", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-golf-leaderboard",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn golf_player(
         &self,
         params: YahooSportsGolfPlayerParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-golf-player", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-golf-player",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn golf_player_news(
         &self,
         params: YahooSportsGolfPlayerNewsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-golf-player-news", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-golf-player-news",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn golf_players(
         &self,
         params: YahooSportsGolfPlayersParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-golf-players", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-golf-players",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn golf_schedule(
         &self,
         params: YahooSportsGolfScheduleParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-golf-schedule", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-golf-schedule",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn home(&self, params: YahooSportsHomeParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-home", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-home",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn injury_report(
         &self,
         params: YahooSportsInjuryReportParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-injury-report", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-injury-report",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn league_schedule(
         &self,
         params: YahooSportsLeagueScheduleParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-league-schedule", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-league-schedule",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn leagues(&self, params: YahooSportsLeaguesParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-leagues", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-leagues",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn mma_fight_card(
         &self,
         params: YahooSportsMmaFightCardParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-mma-fight-card", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-mma-fight-card",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn mma_schedule(
         &self,
         params: YahooSportsMmaScheduleParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-mma-schedule", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-mma-schedule",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn more_news(&self, params: YahooSportsMoreNewsParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-more-news", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-more-news",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn motorsports_race(
         &self,
         params: YahooSportsMotorsportsRaceParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-motorsports-race", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-motorsports-race",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn motorsports_schedule(
@@ -555,82 +657,160 @@ impl YahooSportsApi {
         &self,
         params: YahooSportsNavigationParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-navigation", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-navigation",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn network_catalog(
         &self,
         params: YahooSportsNetworkCatalogParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-network-catalog", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-network-catalog",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn news(&self, params: YahooSportsNewsParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-news", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-news",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn newsletter_archive(
         &self,
         params: YahooSportsNewsletterArchiveParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-newsletter-archive", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-newsletter-archive",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn newsletters(
         &self,
         params: YahooSportsNewslettersParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-newsletters", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-newsletters",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn odds_featured(
         &self,
         params: YahooSportsOddsFeaturedParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-odds-featured", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-odds-featured",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn odds_game(&self, params: YahooSportsOddsGameParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-odds-game", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-odds-game",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn odds_games(
         &self,
         params: YahooSportsOddsGamesParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-odds-games", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-odds-games",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn odds_trending(
         &self,
         params: YahooSportsOddsTrendingParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-odds-trending", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-odds-trending",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn olympics_medals(
         &self,
         params: YahooSportsOlympicsMedalsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-olympics-medals", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-olympics-medals",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn player(&self, params: YahooSportsPlayerParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-player", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-player",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn player_search(
         &self,
         params: YahooSportsPlayerSearchParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-player-search", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-player-search",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn playoff_bracket(
         &self,
         params: YahooSportsPlayoffBracketParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-playoff-bracket", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-playoff-bracket",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn playoff_bracket_catalog(
@@ -650,138 +830,264 @@ impl YahooSportsApi {
         &self,
         params: YahooSportsRssCatalogParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-rss-catalog", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-rss-catalog",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn rss_feed(&self, params: YahooSportsRssFeedParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-rss-feed", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-rss-feed",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn schedule_catalog(
         &self,
         params: YahooSportsScheduleCatalogParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-schedule-catalog", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-schedule-catalog",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn scoreboard(
         &self,
         params: YahooSportsScoreboardParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-scoreboard", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-scoreboard",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn section_stream(
         &self,
         params: YahooSportsSectionStreamParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-section-stream", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-section-stream",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn soccer_scoreboard(
         &self,
         params: YahooSportsSoccerScoreboardParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-soccer-scoreboard", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-soccer-scoreboard",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn sportsbook_catalog(
         &self,
         params: YahooSportsSportsbookCatalogParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-sportsbook-catalog", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-sportsbook-catalog",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn standings(
         &self,
         params: YahooSportsStandingsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-standings", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-standings",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn stats(&self, params: YahooSportsStatsParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-stats", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-stats",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn stats_catalog(
         &self,
         params: YahooSportsStatsCatalogParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-stats-catalog", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-stats-catalog",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn stats_discovery(
         &self,
         params: YahooSportsStatsDiscoveryParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-stats-discovery", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-stats-discovery",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn team(&self, params: YahooSportsTeamParams) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-team", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-team",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn team_roster(
         &self,
         params: YahooSportsTeamRosterParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-team-roster", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-team-roster",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn team_schedule(
         &self,
         params: YahooSportsTeamScheduleParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-team-schedule", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-team-schedule",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn tennis_rankings(
         &self,
         params: YahooSportsTennisRankingsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-tennis-rankings", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-tennis-rankings",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn tennis_schedule(
         &self,
         params: YahooSportsTennisScheduleParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-tennis-schedule", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-tennis-schedule",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn tennis_scoreboard(
         &self,
         params: YahooSportsTennisScoreboardParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-tennis-scoreboard", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-tennis-scoreboard",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn topic_news(
         &self,
         params: YahooSportsTopicNewsParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-topic-news", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-topic-news",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn video_headlines(
         &self,
         params: YahooSportsVideoHeadlinesParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-video-headlines", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-video-headlines",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn video_list_catalog(
         &self,
         params: YahooSportsVideoListCatalogParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-video-list-catalog", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-video-list-catalog",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
     pub async fn watch_schedule(
         &self,
         params: YahooSportsWatchScheduleParams,
     ) -> Result<ApiResponse, Error> {
-        self.inner.call("yahoo-sports-watch-schedule", &params, RequestOptions::default()).await
+        self.inner
+            .call(
+                "yahoo-sports-watch-schedule",
+                &params,
+                RequestOptions::default(),
+            )
+            .await
     }
 
 }
