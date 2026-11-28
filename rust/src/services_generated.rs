@@ -13,7 +13,9 @@ pub struct Services {
 impl Services {
     pub(crate) fn new(inner: Arc<ClientInner>) -> Self {
         Self {
-            yahoo_sports: YahooSportsApi { inner: Arc::clone(&inner) },
+            yahoo_sports: YahooSportsApi {
+                inner: Arc::clone(&inner),
+            },
         }
     }
 }
@@ -449,11 +451,7 @@ impl YahooSportsApi {
 
     pub async fn draft(&self, params: YahooSportsDraftParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-draft",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-draft", &params, RequestOptions::default())
             .await
     }
 
@@ -472,11 +470,7 @@ impl YahooSportsApi {
 
     pub async fn game(&self, params: YahooSportsGameParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-game",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-game", &params, RequestOptions::default())
             .await
     }
 
@@ -547,11 +541,7 @@ impl YahooSportsApi {
 
     pub async fn home(&self, params: YahooSportsHomeParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-home",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-home", &params, RequestOptions::default())
             .await
     }
 
@@ -583,11 +573,7 @@ impl YahooSportsApi {
 
     pub async fn leagues(&self, params: YahooSportsLeaguesParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-leagues",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-leagues", &params, RequestOptions::default())
             .await
     }
 
@@ -619,11 +605,7 @@ impl YahooSportsApi {
 
     pub async fn more_news(&self, params: YahooSportsMoreNewsParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-more-news",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-more-news", &params, RequestOptions::default())
             .await
     }
 
@@ -681,11 +663,7 @@ impl YahooSportsApi {
 
     pub async fn news(&self, params: YahooSportsNewsParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-news",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-news", &params, RequestOptions::default())
             .await
     }
 
@@ -730,11 +708,7 @@ impl YahooSportsApi {
 
     pub async fn odds_game(&self, params: YahooSportsOddsGameParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-odds-game",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-odds-game", &params, RequestOptions::default())
             .await
     }
 
@@ -779,11 +753,7 @@ impl YahooSportsApi {
 
     pub async fn player(&self, params: YahooSportsPlayerParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-player",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-player", &params, RequestOptions::default())
             .await
     }
 
@@ -841,11 +811,7 @@ impl YahooSportsApi {
 
     pub async fn rss_feed(&self, params: YahooSportsRssFeedParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-rss-feed",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-rss-feed", &params, RequestOptions::default())
             .await
     }
 
@@ -919,21 +885,13 @@ impl YahooSportsApi {
         params: YahooSportsStandingsParams,
     ) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-standings",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-standings", &params, RequestOptions::default())
             .await
     }
 
     pub async fn stats(&self, params: YahooSportsStatsParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-stats",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-stats", &params, RequestOptions::default())
             .await
     }
 
@@ -965,11 +923,7 @@ impl YahooSportsApi {
 
     pub async fn team(&self, params: YahooSportsTeamParams) -> Result<ApiResponse, Error> {
         self.inner
-            .call(
-                "yahoo-sports-team",
-                &params,
-                RequestOptions::default(),
-            )
+            .call("yahoo-sports-team", &params, RequestOptions::default())
             .await
     }
 
@@ -1089,5 +1043,4 @@ impl YahooSportsApi {
             )
             .await
     }
-
 }

@@ -2021,7 +2021,7 @@ YahooSportsVideoHeadlinesParams = TypedDict('YahooSportsVideoHeadlinesParams', {
     '_timeout': NotRequired[float],
     '_headers': NotRequired[Mapping[str, str]],
     'list_id': Required[str],
-    'count': NotRequired[Literal['1', '6']],
+    'count': NotRequired[Literal[1, 6]],
 }, total=False)
 
 YahooSportsVideoListCatalogResponse = ModelYahoosportsVideoListCatalogResponseDoc
@@ -5922,7 +5922,7 @@ YahooSportsVideoHeadlinesDefaultParams = TypedDict('YahooSportsVideoHeadlinesDef
     '_headers': NotRequired[Mapping[str, str]],
     '_response_type': NotRequired[Literal["auto", "json"]],
     'list_id': Required[str],
-    'count': NotRequired[Literal['1', '6']],
+    'count': NotRequired[Literal[1, 6]],
 }, total=False)
 
 YahooSportsVideoHeadlinesTextResponseParams = TypedDict('YahooSportsVideoHeadlinesTextResponseParams', {
@@ -5930,7 +5930,7 @@ YahooSportsVideoHeadlinesTextResponseParams = TypedDict('YahooSportsVideoHeadlin
     '_headers': NotRequired[Mapping[str, str]],
     '_response_type': Required[Literal["text"]],
     'list_id': Required[str],
-    'count': NotRequired[Literal['1', '6']],
+    'count': NotRequired[Literal[1, 6]],
 }, total=False)
 
 YahooSportsVideoHeadlinesStreamParams = TypedDict('YahooSportsVideoHeadlinesStreamParams', {
@@ -5938,7 +5938,7 @@ YahooSportsVideoHeadlinesStreamParams = TypedDict('YahooSportsVideoHeadlinesStre
     '_headers': NotRequired[Mapping[str, str]],
     '_response_type': Required[Literal["stream"]],
     'list_id': Required[str],
-    'count': NotRequired[Literal['1', '6']],
+    'count': NotRequired[Literal[1, 6]],
 }, total=False)
 
 YahooSportsVideoListCatalogDefaultParams = TypedDict('YahooSportsVideoListCatalogDefaultParams', {
