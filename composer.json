@@ -1,0 +1,48 @@
+{
+  "name": "crawlora/yahoo-sports",
+  "description": "Crawlora Yahoo Sports API client with 53 endpoints for league, team, player, game, schedule, standings, rankings, and fantasy sports data",
+  "keywords": [
+    "crawlora",
+    "api-client",
+    "sdk",
+    "web-scraping",
+    "scraping-api",
+    "yahoo-sports",
+    "yahoo-sports-api",
+    "yahoo-sports-scraper",
+    "yahoo-sports-data",
+    "yahoo-sports-league",
+    "yahoo-sports-team",
+    "yahoo-sports-player",
+    "yahoo-sports-game",
+    "yahoo-sports-schedule",
+    "yahoo-sports-standings",
+    "yahoo-sports-rankings",
+    "yahoo-sports-fantasy-sports-data"
+  ],
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Crawlora\\YahooSports\\": "php/src/Crawlora/YahooSports/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Crawlora\\YahooSports\\Tests\\": "php/tests/"
+    }
+  },
+  "scripts": {
+    "test": "php php/tests/client_test.php"
+  },
+  "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-php-homepage",
+  "support": {
+    "source": "https://github.com/Crawlora-org/crawlora-yahoo-sports",
+    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-php-api-docs"
+  }
+}

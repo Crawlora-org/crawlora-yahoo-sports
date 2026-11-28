@@ -1,0 +1,2867 @@
+{
+  "platform": "yahoo-sports",
+  "operationCount": 53,
+  "operationIds": [
+    "yahoo-sports-college-rankings",
+    "yahoo-sports-draft",
+    "yahoo-sports-dropdown-catalog",
+    "yahoo-sports-game",
+    "yahoo-sports-golf-leaderboard",
+    "yahoo-sports-golf-player",
+    "yahoo-sports-golf-player-news",
+    "yahoo-sports-golf-players",
+    "yahoo-sports-golf-schedule",
+    "yahoo-sports-home",
+    "yahoo-sports-injury-report",
+    "yahoo-sports-league-schedule",
+    "yahoo-sports-leagues",
+    "yahoo-sports-mma-fight-card",
+    "yahoo-sports-mma-schedule",
+    "yahoo-sports-more-news",
+    "yahoo-sports-motorsports-race",
+    "yahoo-sports-motorsports-schedule",
+    "yahoo-sports-navigation",
+    "yahoo-sports-network-catalog",
+    "yahoo-sports-news",
+    "yahoo-sports-newsletter-archive",
+    "yahoo-sports-newsletters",
+    "yahoo-sports-odds-featured",
+    "yahoo-sports-odds-game",
+    "yahoo-sports-odds-games",
+    "yahoo-sports-odds-trending",
+    "yahoo-sports-olympics-medals",
+    "yahoo-sports-player",
+    "yahoo-sports-player-search",
+    "yahoo-sports-playoff-bracket",
+    "yahoo-sports-playoff-bracket-catalog",
+    "yahoo-sports-rss-catalog",
+    "yahoo-sports-rss-feed",
+    "yahoo-sports-schedule-catalog",
+    "yahoo-sports-scoreboard",
+    "yahoo-sports-section-stream",
+    "yahoo-sports-soccer-scoreboard",
+    "yahoo-sports-sportsbook-catalog",
+    "yahoo-sports-standings",
+    "yahoo-sports-stats",
+    "yahoo-sports-stats-catalog",
+    "yahoo-sports-stats-discovery",
+    "yahoo-sports-team",
+    "yahoo-sports-team-roster",
+    "yahoo-sports-team-schedule",
+    "yahoo-sports-tennis-rankings",
+    "yahoo-sports-tennis-schedule",
+    "yahoo-sports-tennis-scoreboard",
+    "yahoo-sports-topic-news",
+    "yahoo-sports-video-headlines",
+    "yahoo-sports-video-list-catalog",
+    "yahoo-sports-watch-schedule"
+  ],
+  "methods": {
+    "college_rankings": "yahoo-sports-college-rankings",
+    "draft": "yahoo-sports-draft",
+    "dropdown_catalog": "yahoo-sports-dropdown-catalog",
+    "game": "yahoo-sports-game",
+    "golf_leaderboard": "yahoo-sports-golf-leaderboard",
+    "golf_player": "yahoo-sports-golf-player",
+    "golf_player_news": "yahoo-sports-golf-player-news",
+    "golf_players": "yahoo-sports-golf-players",
+    "golf_schedule": "yahoo-sports-golf-schedule",
+    "home": "yahoo-sports-home",
+    "injury_report": "yahoo-sports-injury-report",
+    "league_schedule": "yahoo-sports-league-schedule",
+    "leagues": "yahoo-sports-leagues",
+    "mma_fight_card": "yahoo-sports-mma-fight-card",
+    "mma_schedule": "yahoo-sports-mma-schedule",
+    "more_news": "yahoo-sports-more-news",
+    "motorsports_race": "yahoo-sports-motorsports-race",
+    "motorsports_schedule": "yahoo-sports-motorsports-schedule",
+    "navigation": "yahoo-sports-navigation",
+    "network_catalog": "yahoo-sports-network-catalog",
+    "news": "yahoo-sports-news",
+    "newsletter_archive": "yahoo-sports-newsletter-archive",
+    "newsletters": "yahoo-sports-newsletters",
+    "odds_featured": "yahoo-sports-odds-featured",
+    "odds_game": "yahoo-sports-odds-game",
+    "odds_games": "yahoo-sports-odds-games",
+    "odds_trending": "yahoo-sports-odds-trending",
+    "olympics_medals": "yahoo-sports-olympics-medals",
+    "player": "yahoo-sports-player",
+    "player_search": "yahoo-sports-player-search",
+    "playoff_bracket": "yahoo-sports-playoff-bracket",
+    "playoff_bracket_catalog": "yahoo-sports-playoff-bracket-catalog",
+    "rss_catalog": "yahoo-sports-rss-catalog",
+    "rss_feed": "yahoo-sports-rss-feed",
+    "schedule_catalog": "yahoo-sports-schedule-catalog",
+    "scoreboard": "yahoo-sports-scoreboard",
+    "section_stream": "yahoo-sports-section-stream",
+    "soccer_scoreboard": "yahoo-sports-soccer-scoreboard",
+    "sportsbook_catalog": "yahoo-sports-sportsbook-catalog",
+    "standings": "yahoo-sports-standings",
+    "stats": "yahoo-sports-stats",
+    "stats_catalog": "yahoo-sports-stats-catalog",
+    "stats_discovery": "yahoo-sports-stats-discovery",
+    "team": "yahoo-sports-team",
+    "team_roster": "yahoo-sports-team-roster",
+    "team_schedule": "yahoo-sports-team-schedule",
+    "tennis_rankings": "yahoo-sports-tennis-rankings",
+    "tennis_schedule": "yahoo-sports-tennis-schedule",
+    "tennis_scoreboard": "yahoo-sports-tennis-scoreboard",
+    "topic_news": "yahoo-sports-topic-news",
+    "video_headlines": "yahoo-sports-video-headlines",
+    "video_list_catalog": "yahoo-sports-video-list-catalog",
+    "watch_schedule": "yahoo-sports-watch-schedule"
+  },
+  "operations": {
+    "yahoo-sports-college-rankings": {
+      "id": "yahoo-sports-college-rankings",
+      "method": "GET",
+      "path": "/yahoo-sports/college-rankings",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ]
+        },
+        {
+          "name": "poll_type",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "date",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "tz",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "College ranking league",
+          "enum": [
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "college-football"
+        },
+        {
+          "description": "Exact Poll Type value from the live rankings filter catalog; defaults to the page's current poll",
+          "in": "query",
+          "name": "poll_type",
+          "type": "string",
+          "x-example": "AP_TOP_25"
+        },
+        {
+          "description": "Exact Poll Date selector value from the live catalog (college football only)",
+          "in": "query",
+          "name": "date",
+          "type": "string",
+          "x-example": "2026-10-25-07:00"
+        },
+        {
+          "description": "Optional IANA timezone for game times embedded in ranking rows; defaults to UTC",
+          "in": "query",
+          "name": "tz",
+          "type": "string",
+          "x-example": "Asia/Shanghai"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-draft": {
+      "id": "yahoo-sports-draft",
+      "method": "GET",
+      "path": "/yahoo-sports/draft",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba"
+          ]
+        },
+        {
+          "name": "view",
+          "in": "query",
+          "type": "string",
+          "enum": [
+            "results",
+            "mock",
+            "big-board",
+            "news"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo draft league; use yahoo-sports-leagues (draft=true)",
+          "enum": [
+            "nfl",
+            "nba"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        },
+        {
+          "description": "Yahoo Draft page: results, mock, big-board, or news; defaults to results",
+          "enum": [
+            "results",
+            "mock",
+            "big-board",
+            "news"
+          ],
+          "in": "query",
+          "name": "view",
+          "type": "string",
+          "x-example": "results"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-dropdown-catalog": {
+      "id": "yahoo-sports-dropdown-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/dropdown-catalog",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-game": {
+      "id": "yahoo-sports-game",
+      "method": "GET",
+      "path": "/yahoo-sports/game",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ]
+        },
+        {
+          "name": "game",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "game_url",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "mlb"
+        },
+        {
+          "description": "Yahoo game slug for direct league pages; supply game or game_url",
+          "in": "query",
+          "name": "game",
+          "type": "string",
+          "x-example": "cleveland-guardians-detroit-tigers-460811106"
+        },
+        {
+          "description": "Exact game.url from a soccer scoreboard; requires league=soccer and cannot be combined with game",
+          "in": "query",
+          "name": "game_url",
+          "type": "string",
+          "x-example": "https://sports.yahoo.com/soccer/european-championship-finals/belgium-france-13514469/"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-golf-leaderboard": {
+      "id": "yahoo-sports-golf-leaderboard",
+      "method": "GET",
+      "path": "/yahoo-sports/golf-leaderboard",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "tournament",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "season",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo Sports golf tournament id from a golf-schedule response's id field",
+          "in": "query",
+          "name": "tournament",
+          "required": true,
+          "type": "string",
+          "x-example": "golf.e.23"
+        },
+        {
+          "description": "4-digit season year (a tournament id is reused across years); defaults to the tournament's most recent season",
+          "in": "query",
+          "name": "season",
+          "type": "integer",
+          "x-example": 2026
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-golf-player": {
+      "id": "yahoo-sports-golf-player",
+      "method": "GET",
+      "path": "/yahoo-sports/golf-player",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "player_url",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Canonical Yahoo Golf player profile URL",
+          "in": "query",
+          "name": "player_url",
+          "required": true,
+          "type": "string",
+          "x-example": "https://sports.yahoo.com/golf/players/Ludvig+Aberg/22880/"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-golf-player-news": {
+      "id": "yahoo-sports-golf-player-news",
+      "method": "GET",
+      "path": "/yahoo-sports/golf-player-news",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "player_url",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "mode",
+          "in": "query",
+          "type": "string",
+          "enum": [
+            "top",
+            "latest"
+          ]
+        },
+        {
+          "name": "cursor",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Canonical Yahoo Golf player URL",
+          "in": "query",
+          "name": "player_url",
+          "required": true,
+          "type": "string",
+          "x-example": "https://sports.yahoo.com/golf/players/Ludvig+Aberg/22880/"
+        },
+        {
+          "description": "Top News or Latest",
+          "enum": [
+            "top",
+            "latest"
+          ],
+          "in": "query",
+          "name": "mode",
+          "type": "string",
+          "x-example": "latest"
+        },
+        {
+          "description": "Opaque next_cursor returned by a previous latest response",
+          "in": "query",
+          "name": "cursor",
+          "type": "string"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-golf-players": {
+      "id": "yahoo-sports-golf-players",
+      "method": "GET",
+      "path": "/yahoo-sports/golf-players",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-golf-schedule": {
+      "id": "yahoo-sports-golf-schedule",
+      "method": "GET",
+      "path": "/yahoo-sports/golf-schedule",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "tour",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "pga-tour",
+            "pga-european-tours",
+            "lpga-tour",
+            "champions-tour",
+            "european-tour",
+            "korn-ferry-tour"
+          ]
+        },
+        {
+          "name": "season",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Golf tour key",
+          "enum": [
+            "pga-tour",
+            "pga-european-tours",
+            "lpga-tour",
+            "champions-tour",
+            "european-tour",
+            "korn-ferry-tour"
+          ],
+          "in": "query",
+          "name": "tour",
+          "required": true,
+          "type": "string",
+          "x-example": "pga-tour"
+        },
+        {
+          "description": "4-digit season year; defaults to the tour's current season",
+          "in": "query",
+          "name": "season",
+          "type": "integer",
+          "x-example": 2026
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-home": {
+      "id": "yahoo-sports-home",
+      "method": "GET",
+      "path": "/yahoo-sports/home",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-injury-report": {
+      "id": "yahoo-sports-injury-report",
+      "method": "GET",
+      "path": "/yahoo-sports/injury-report",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl"
+          ]
+        },
+        {
+          "name": "team_id",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League with an injury page",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nba"
+        },
+        {
+          "description": "Optional Yahoo team ID from yahoo-sports-dropdown-catalog; omit for All Teams",
+          "in": "query",
+          "name": "team_id",
+          "type": "string",
+          "x-example": "nba.t.21"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-league-schedule": {
+      "id": "yahoo-sports-league-schedule",
+      "method": "GET",
+      "path": "/yahoo-sports/league-schedule",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ]
+        },
+        {
+          "name": "season",
+          "in": "query",
+          "type": "integer"
+        },
+        {
+          "name": "date",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "week",
+          "in": "query",
+          "type": "integer"
+        },
+        {
+          "name": "seasonPhase",
+          "in": "query",
+          "type": "string",
+          "enum": [
+            "PRESEASON",
+            "REGULAR_SEASON",
+            "POSTSEASON"
+          ]
+        },
+        {
+          "name": "leagueFilter",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo league key",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        },
+        {
+          "description": "Optional season year from yahoo-sports-schedule-catalog",
+          "in": "query",
+          "name": "season",
+          "type": "integer",
+          "x-example": 2026
+        },
+        {
+          "description": "Optional date filter in YYYY-MM-DD form; for schedule pages with date tabs",
+          "in": "query",
+          "name": "date",
+          "type": "string",
+          "x-example": "2026-10-04"
+        },
+        {
+          "description": "Optional week value from yahoo-sports-schedule-catalog",
+          "in": "query",
+          "name": "week",
+          "type": "integer",
+          "x-example": 9
+        },
+        {
+          "description": "Optional week phase from the catalog",
+          "enum": [
+            "PRESEASON",
+            "REGULAR_SEASON",
+            "POSTSEASON"
+          ],
+          "in": "query",
+          "name": "seasonPhase",
+          "type": "string",
+          "x-example": "REGULAR_SEASON"
+        },
+        {
+          "description": "Exact leagueFilter value from the schedule catalog (NCAAF/NCAAB/NCAAW conference, division or Top 25 option)",
+          "in": "query",
+          "name": "leagueFilter",
+          "type": "string"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-leagues": {
+      "id": "yahoo-sports-leagues",
+      "method": "GET",
+      "path": "/yahoo-sports/leagues",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-mma-fight-card": {
+      "id": "yahoo-sports-mma-fight-card",
+      "method": "GET",
+      "path": "/yahoo-sports/mma-fight-card",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-mma-schedule": {
+      "id": "yahoo-sports-mma-schedule",
+      "method": "GET",
+      "path": "/yahoo-sports/mma-schedule",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-more-news": {
+      "id": "yahoo-sports-more-news",
+      "method": "GET",
+      "path": "/yahoo-sports/more-news",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "page",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "default": 1,
+          "description": "1-based Yahoo More News page number; defaults to 1",
+          "in": "query",
+          "minimum": 1,
+          "name": "page",
+          "type": "integer",
+          "x-example": 2
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-motorsports-race": {
+      "id": "yahoo-sports-motorsports-race",
+      "method": "GET",
+      "path": "/yahoo-sports/motorsports-race",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "series",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "f1",
+            "nascar"
+          ]
+        },
+        {
+          "name": "race",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Motorsports series key",
+          "enum": [
+            "f1",
+            "nascar"
+          ],
+          "in": "query",
+          "name": "series",
+          "required": true,
+          "type": "string",
+          "x-example": "f1"
+        },
+        {
+          "description": "Yahoo Sports race slug from a motorsports-schedule response's race url",
+          "in": "query",
+          "name": "race",
+          "required": true,
+          "type": "string",
+          "x-example": "australian-grand-prix-2026-2961"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-motorsports-schedule": {
+      "id": "yahoo-sports-motorsports-schedule",
+      "method": "GET",
+      "path": "/yahoo-sports/motorsports-schedule",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "series",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "f1",
+            "nascar"
+          ]
+        },
+        {
+          "name": "season",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Motorsports series key",
+          "enum": [
+            "f1",
+            "nascar"
+          ],
+          "in": "query",
+          "name": "series",
+          "required": true,
+          "type": "string",
+          "x-example": "f1"
+        },
+        {
+          "description": "4-digit season year; defaults to the current season",
+          "in": "query",
+          "name": "season",
+          "type": "integer",
+          "x-example": 2026
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-navigation": {
+      "id": "yahoo-sports-navigation",
+      "method": "GET",
+      "path": "/yahoo-sports/navigation",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "section_url",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Full Yahoo Sports page URL; leave blank for home navigation",
+          "in": "query",
+          "name": "section_url",
+          "type": "string",
+          "x-example": "https://sports.yahoo.com/golf/"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-network-catalog": {
+      "id": "yahoo-sports-network-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/network-catalog",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-news": {
+      "id": "yahoo-sports-news",
+      "method": "GET",
+      "path": "/yahoo-sports/news",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-newsletter-archive": {
+      "id": "yahoo-sports-newsletter-archive",
+      "method": "GET",
+      "path": "/yahoo-sports/newsletter-archive",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "newsletter",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Newsletter slug from yahoo-sports-newsletters",
+          "in": "query",
+          "name": "newsletter",
+          "required": true,
+          "type": "string",
+          "x-example": "yahoo-sports-am"
+        },
+        {
+          "default": 1,
+          "description": "1-based Yahoo archive page number; defaults to 1",
+          "in": "query",
+          "minimum": 1,
+          "name": "page",
+          "type": "integer",
+          "x-example": 2
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-newsletters": {
+      "id": "yahoo-sports-newsletters",
+      "method": "GET",
+      "path": "/yahoo-sports/newsletters",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-odds-featured": {
+      "id": "yahoo-sports-odds-featured",
+      "method": "GET",
+      "path": "/yahoo-sports/odds-featured",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-odds-game": {
+      "id": "yahoo-sports-odds-game",
+      "method": "GET",
+      "path": "/yahoo-sports/odds-game",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "game_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "tz",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo game ID from an odds game list",
+          "in": "query",
+          "name": "game_id",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl.g.20261101002"
+        },
+        {
+          "description": "Optional IANA timezone for game time display; defaults to UTC",
+          "in": "query",
+          "name": "tz",
+          "type": "string",
+          "x-example": "Asia/Shanghai"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-odds-games": {
+      "id": "yahoo-sports-odds-games",
+      "method": "GET",
+      "path": "/yahoo-sports/odds-games",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "ncaaf",
+            "nba",
+            "mlb",
+            "nhl",
+            "ncaab",
+            "ncaaw",
+            "wnba",
+            "soccer.l.fbgb",
+            "soccer.l.fbchampions",
+            "soccer.l.mls",
+            "soccer.l.fbes",
+            "soccer.l.fbwcup",
+            "golf",
+            "ten"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Exact Graphite league value from yahoo-sports-sportsbook-catalog",
+          "enum": [
+            "nfl",
+            "ncaaf",
+            "nba",
+            "mlb",
+            "nhl",
+            "ncaab",
+            "ncaaw",
+            "wnba",
+            "soccer.l.fbgb",
+            "soccer.l.fbchampions",
+            "soccer.l.mls",
+            "soccer.l.fbes",
+            "soccer.l.fbwcup",
+            "golf",
+            "ten"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-odds-trending": {
+      "id": "yahoo-sports-odds-trending",
+      "method": "GET",
+      "path": "/yahoo-sports/odds-trending",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-olympics-medals": {
+      "id": "yahoo-sports-olympics-medals",
+      "method": "GET",
+      "path": "/yahoo-sports/olympics-medals",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-player": {
+      "id": "yahoo-sports-player",
+      "method": "GET",
+      "path": "/yahoo-sports/player",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ]
+        },
+        {
+          "name": "player",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        },
+        {
+          "description": "Numeric Yahoo Sports player id",
+          "in": "query",
+          "name": "player",
+          "required": true,
+          "type": "string",
+          "x-example": "42019"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-player-search": {
+      "id": "yahoo-sports-player-search",
+      "method": "GET",
+      "path": "/yahoo-sports/player-search",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "golf"
+          ]
+        },
+        {
+          "name": "name",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Player-search page key",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "golf"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nba"
+        },
+        {
+          "description": "Player name or prefix (at least three characters)",
+          "in": "query",
+          "name": "name",
+          "required": true,
+          "type": "string",
+          "x-example": "LeBron"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-playoff-bracket": {
+      "id": "yahoo-sports-playoff-bracket",
+      "method": "GET",
+      "path": "/yahoo-sports/playoff-bracket",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ]
+        },
+        {
+          "name": "season",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo league key",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nba"
+        },
+        {
+          "description": "Optional season year from yahoo-sports-playoff-bracket-catalog; defaults to Yahoo's current season",
+          "in": "query",
+          "name": "season",
+          "type": "integer",
+          "x-example": 2025
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-playoff-bracket-catalog": {
+      "id": "yahoo-sports-playoff-bracket-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/playoff-bracket-catalog",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo league key",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nba"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-rss-catalog": {
+      "id": "yahoo-sports-rss-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/rss-catalog",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-rss-feed": {
+      "id": "yahoo-sports-rss-feed",
+      "method": "GET",
+      "path": "/yahoo-sports/rss-feed",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "feed",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Feed key from yahoo-sports-rss-catalog",
+          "in": "query",
+          "name": "feed",
+          "required": true,
+          "type": "string",
+          "x-example": "general-news"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-schedule-catalog": {
+      "id": "yahoo-sports-schedule-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/schedule-catalog",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo league key",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-scoreboard": {
+      "id": "yahoo-sports-scoreboard",
+      "method": "GET",
+      "path": "/yahoo-sports/scoreboard",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ]
+        },
+        {
+          "name": "date",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "month",
+          "in": "query",
+          "type": "integer"
+        },
+        {
+          "name": "competition_id",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "season",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        },
+        {
+          "description": "Date as YYYY-MM-DD; defaults to Yahoo Sports' current scoreboard date",
+          "in": "query",
+          "name": "date",
+          "type": "string",
+          "x-example": "2026-08-13"
+        },
+        {
+          "description": "Optional root soccer scoreboard month from 1 to 12; only with league=soccer",
+          "in": "query",
+          "name": "month",
+          "type": "integer",
+          "x-example": 11
+        },
+        {
+          "description": "Exact source competition id from yahoo-sports-soccer-scoreboard; only with league=soccer",
+          "in": "query",
+          "name": "competition_id",
+          "type": "string",
+          "x-example": "soccer.l.fbgb"
+        },
+        {
+          "description": "Optional season year for a direct soccer competition page; discover values from yahoo-sports-soccer-scoreboard",
+          "in": "query",
+          "name": "season",
+          "type": "integer",
+          "x-example": 2025
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-section-stream": {
+      "id": "yahoo-sports-section-stream",
+      "method": "GET",
+      "path": "/yahoo-sports/section-stream",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "section_url",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "page_offset",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Full HTTPS Yahoo Sports article-list URL from yahoo-sports-navigation",
+          "in": "query",
+          "name": "section_url",
+          "required": true,
+          "type": "string",
+          "x-example": "https://sports.yahoo.com/indycar/"
+        },
+        {
+          "description": "Exact upstream pageOffset. Defaults to the section page's initial offset; use page_info.start + page_info.count for the next page",
+          "in": "query",
+          "name": "page_offset",
+          "type": "integer",
+          "x-example": 10
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-soccer-scoreboard": {
+      "id": "yahoo-sports-soccer-scoreboard",
+      "method": "GET",
+      "path": "/yahoo-sports/soccer-scoreboard",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "date",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "month",
+          "in": "query",
+          "type": "integer"
+        },
+        {
+          "name": "competition_id",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Date as YYYY-MM-DD; defaults to Yahoo Sports' current soccer scoreboard date",
+          "in": "query",
+          "name": "date",
+          "type": "string",
+          "x-example": "2026-11-01"
+        },
+        {
+          "description": "Optional Yahoo soccer scoreboard month number (1–12); may be combined with date",
+          "in": "query",
+          "name": "month",
+          "type": "integer",
+          "x-example": 10
+        },
+        {
+          "description": "Exact source competition id from this response's competitions catalog; mirrors the page's client-side selector",
+          "in": "query",
+          "name": "competition_id",
+          "type": "string",
+          "x-example": "soccer.l.fbgb"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-sportsbook-catalog": {
+      "id": "yahoo-sports-sportsbook-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/sportsbook-catalog",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-standings": {
+      "id": "yahoo-sports-standings",
+      "method": "GET",
+      "path": "/yahoo-sports/standings",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "world-cup",
+            "europa-league"
+          ]
+        },
+        {
+          "name": "season",
+          "in": "query",
+          "type": "integer"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "world-cup",
+            "europa-league"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "mlb"
+        },
+        {
+          "description": "Optional soccer standings season from yahoo-sports-soccer-scoreboard",
+          "in": "query",
+          "name": "season",
+          "type": "integer",
+          "x-example": 2026
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-stats": {
+      "id": "yahoo-sports-stats",
+      "method": "GET",
+      "path": "/yahoo-sports/stats",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "ligamx-clausura",
+            "world-cup",
+            "concacaf-gold-cup",
+            "golf"
+          ]
+        },
+        {
+          "name": "pageType",
+          "in": "query",
+          "type": "string",
+          "enum": [
+            "individual",
+            "weekly",
+            "team"
+          ]
+        },
+        {
+          "name": "selectedTable",
+          "in": "query",
+          "type": "integer"
+        },
+        {
+          "name": "qualified",
+          "in": "query",
+          "type": "boolean"
+        },
+        {
+          "name": "leagueStructure",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "positionIds",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "cutTypeIds",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "sortStatId",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "week",
+          "in": "query",
+          "type": "integer"
+        },
+        {
+          "name": "weekSeasonPhase",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Stats league key",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "ligamx-clausura",
+            "world-cup",
+            "concacaf-gold-cup",
+            "golf"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nba"
+        },
+        {
+          "description": "Stats page type; defaults to individual",
+          "enum": [
+            "individual",
+            "weekly",
+            "team"
+          ],
+          "in": "query",
+          "name": "pageType",
+          "type": "string",
+          "x-example": "individual"
+        },
+        {
+          "description": "Tab id from the response's tabs list; defaults to 0",
+          "in": "query",
+          "name": "selectedTable",
+          "type": "integer",
+          "x-example": 0
+        },
+        {
+          "description": "Qualified leaders filter, when listed by stats-discovery",
+          "in": "query",
+          "name": "qualified",
+          "type": "boolean",
+          "x-example": false
+        },
+        {
+          "description": "Structure id from stats-discovery, e.g. nba.struct.conf.1",
+          "in": "query",
+          "name": "leagueStructure",
+          "type": "string"
+        },
+        {
+          "description": "Position id from stats-discovery, e.g. POINT_GUARD",
+          "in": "query",
+          "name": "positionIds",
+          "type": "string"
+        },
+        {
+          "description": "Split/situation id from stats-discovery, e.g. HOME",
+          "in": "query",
+          "name": "cutTypeIds",
+          "type": "string"
+        },
+        {
+          "description": "Sort id from the response's sort_stat_ids, e.g. TOTAL_REBOUNDS_PER_GAME",
+          "in": "query",
+          "name": "sortStatId",
+          "type": "string"
+        },
+        {
+          "description": "Week number from stats-discovery; pair with weekSeasonPhase",
+          "in": "query",
+          "name": "week",
+          "type": "integer"
+        },
+        {
+          "description": "Phase value paired with week, e.g. REGULAR_SEASON or POSTSEASON",
+          "in": "query",
+          "name": "weekSeasonPhase",
+          "type": "string"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-stats-catalog": {
+      "id": "yahoo-sports-stats-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/stats-catalog",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-stats-discovery": {
+      "id": "yahoo-sports-stats-discovery",
+      "method": "GET",
+      "path": "/yahoo-sports/stats-discovery",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "ligamx-clausura",
+            "world-cup",
+            "concacaf-gold-cup",
+            "golf"
+          ]
+        },
+        {
+          "name": "pageType",
+          "in": "query",
+          "type": "string",
+          "enum": [
+            "individual",
+            "weekly",
+            "team"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Stats league key",
+          "enum": [
+            "nfl",
+            "nba",
+            "mlb",
+            "nhl",
+            "wnba",
+            "college-football",
+            "college-basketball",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "ligamx-clausura",
+            "world-cup",
+            "concacaf-gold-cup",
+            "golf"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nba"
+        },
+        {
+          "description": "Stats page type; defaults to individual",
+          "enum": [
+            "individual",
+            "weekly",
+            "team"
+          ],
+          "in": "query",
+          "name": "pageType",
+          "type": "string",
+          "x-example": "individual"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-team": {
+      "id": "yahoo-sports-team",
+      "method": "GET",
+      "path": "/yahoo-sports/team",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ]
+        },
+        {
+          "name": "team",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        },
+        {
+          "description": "Yahoo Sports team slug",
+          "in": "query",
+          "name": "team",
+          "required": true,
+          "type": "string",
+          "x-example": "green-bay"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-team-roster": {
+      "id": "yahoo-sports-team-roster",
+      "method": "GET",
+      "path": "/yahoo-sports/team-roster",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ]
+        },
+        {
+          "name": "team",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        },
+        {
+          "description": "Yahoo Sports team slug",
+          "in": "query",
+          "name": "team",
+          "required": true,
+          "type": "string",
+          "x-example": "green-bay"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-team-schedule": {
+      "id": "yahoo-sports-team-schedule",
+      "method": "GET",
+      "path": "/yahoo-sports/team-schedule",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "league",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ]
+        },
+        {
+          "name": "team",
+          "in": "query",
+          "type": "string",
+          "required": true
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "League key",
+          "enum": [
+            "nfl",
+            "nba",
+            "wnba",
+            "mlb",
+            "nhl",
+            "college-football",
+            "college-basketball",
+            "college-womens-basketball",
+            "soccer",
+            "mls",
+            "premier-league",
+            "la-liga",
+            "serie-a",
+            "bundesliga",
+            "ligue-1",
+            "champions-league",
+            "nwsl",
+            "ligamx-apertura",
+            "ligamx-clausura",
+            "copa-america",
+            "club-world-cup",
+            "world-cup",
+            "concacaf-champions-cup",
+            "concacaf-gold-cup",
+            "concacaf-league",
+            "womens-world-cup",
+            "europa-league",
+            "euro-championship"
+          ],
+          "in": "query",
+          "name": "league",
+          "required": true,
+          "type": "string",
+          "x-example": "nfl"
+        },
+        {
+          "description": "Yahoo Sports team slug",
+          "in": "query",
+          "name": "team",
+          "required": true,
+          "type": "string",
+          "x-example": "green-bay"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-tennis-rankings": {
+      "id": "yahoo-sports-tennis-rankings",
+      "method": "GET",
+      "path": "/yahoo-sports/tennis-rankings",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "type",
+          "in": "query",
+          "type": "string",
+          "required": true,
+          "enum": [
+            "mens-singles",
+            "womens-singles",
+            "mens-doubles",
+            "womens-doubles"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Rankings type",
+          "enum": [
+            "mens-singles",
+            "womens-singles",
+            "mens-doubles",
+            "womens-doubles"
+          ],
+          "in": "query",
+          "name": "type",
+          "required": true,
+          "type": "string",
+          "x-example": "mens-singles"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-tennis-schedule": {
+      "id": "yahoo-sports-tennis-schedule",
+      "method": "GET",
+      "path": "/yahoo-sports/tennis-schedule",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-tennis-scoreboard": {
+      "id": "yahoo-sports-tennis-scoreboard",
+      "method": "GET",
+      "path": "/yahoo-sports/tennis-scoreboard",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-topic-news": {
+      "id": "yahoo-sports-topic-news",
+      "method": "GET",
+      "path": "/yahoo-sports/topic-news",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "topic",
+          "in": "query",
+          "type": "string"
+        },
+        {
+          "name": "topic_url",
+          "in": "query",
+          "type": "string"
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Open-ended root topic slug",
+          "in": "query",
+          "name": "topic",
+          "type": "string",
+          "x-example": "how-to-watch"
+        },
+        {
+          "description": "Full Yahoo Sports topic URL, including sport-scoped topic pages such as /golf/topic/lpga-tour/",
+          "in": "query",
+          "name": "topic_url",
+          "type": "string"
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-video-headlines": {
+      "id": "yahoo-sports-video-headlines",
+      "method": "GET",
+      "path": "/yahoo-sports/video-headlines",
+      "pathParams": [],
+      "queryParams": [
+        {
+          "name": "list_id",
+          "in": "query",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "count",
+          "in": "query",
+          "type": "integer",
+          "enum": [
+            "1",
+            "6"
+          ]
+        }
+      ],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [
+        {
+          "description": "Yahoo video list UUID from a Watch or video-show page",
+          "in": "query",
+          "name": "list_id",
+          "required": true,
+          "type": "string",
+          "x-example": "dcb9fa54-438f-4388-ab6c-4ac34fea3df9"
+        },
+        {
+          "description": "Yahoo page request count: 1 or 6. Defaults to 6.",
+          "enum": [
+            1,
+            6
+          ],
+          "in": "query",
+          "name": "count",
+          "type": "integer",
+          "x-example": 6
+        }
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-video-list-catalog": {
+      "id": "yahoo-sports-video-list-catalog",
+      "method": "GET",
+      "path": "/yahoo-sports/video-list-catalog",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    },
+    "yahoo-sports-watch-schedule": {
+      "id": "yahoo-sports-watch-schedule",
+      "method": "GET",
+      "path": "/yahoo-sports/watch-schedule",
+      "pathParams": [],
+      "queryParams": [],
+      "bodyParam": null,
+      "bodyRequired": false,
+      "params": [],
+      "produces": [
+        "application/json"
+      ],
+      "security": [
+        "ApiKeyAuth"
+      ]
+    }
+  }
+}
