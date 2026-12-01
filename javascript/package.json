@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/yahoo-sports",
   "version": "0.1.0",
-  "description": "Crawlora Yahoo Sports API client with 53 endpoints for league, team, player, game, schedule, standings, rankings, and fantasy sports data",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted Yahoo Sports API. Access league, team, player, game, schedule, standings, rankings, and fantasy sports data.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-yahoo-sports/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "yahoo-sports", "yahoo-sports-api", "yahoo-sports-scraper", "yahoo-sports-data", "yahoo-sports-league", "yahoo-sports-team", "yahoo-sports-player", "yahoo-sports-game", "yahoo-sports-schedule", "yahoo-sports-standings", "yahoo-sports-rankings", "yahoo-sports-fantasy-sports-data"],

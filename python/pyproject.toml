@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-yahoo-sports"
 version = "0.1.0"
-description = "Crawlora Yahoo Sports API client with 53 endpoints for league, team, player, game, schedule, standings, rankings, and fantasy sports data"
+description = "Python client for Crawlora's hosted Yahoo Sports API. Access league, team, player, game, schedule, standings, rankings, and fantasy sports data."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "yahoo-sports", "yahoo-sports-api", "yahoo-sports-scraper", "yahoo-sports-data", "yahoo-sports-league", "yahoo-sports-team", "yahoo-sports-player", "yahoo-sports-game", "yahoo-sports-schedule", "yahoo-sports-standings", "yahoo-sports-rankings", "yahoo-sports-fantasy-sports-data"]
 requires-python = ">=3.10"
