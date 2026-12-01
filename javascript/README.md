@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted Yahoo Sports API.
 It exposes 53 API endpoints for league, team, player, game, schedule, standings, rankings, and fantasy sports data through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-javascript-homepage). It does not run a browser or scrape Yahoo Sports locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by Yahoo Sports or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-javascript-pricing)
+
 ## Install
 
 ```sh

@@ -1,6 +1,6 @@
 {
   "name": "crawlora/yahoo-sports",
-  "description": "Crawlora Yahoo Sports API client with 53 endpoints for league, team, player, game, schedule, standings, rankings, and fantasy sports data",
+  "description": "PHP client for Crawlora's hosted Yahoo Sports API. Access league, team, player, game, schedule, standings, rankings, and fantasy sports data.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -43,6 +43,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-yahoo-sports",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=yahoo-sports-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-yahoo-sports/blob/main/php/README.md"
   }
 }

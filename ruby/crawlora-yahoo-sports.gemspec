@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-yahoo-sports"
   spec.version = Crawlora::YahooSports::VERSION
   spec.summary = "Yahoo Sports API client for Crawlora (53 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Yahoo Sports API. Covers league, team, player, game, schedule, standings, rankings, and fantasy sports data across 53 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Yahoo Sports API. Access league, team, player, game, schedule, standings, rankings, and fantasy sports data. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

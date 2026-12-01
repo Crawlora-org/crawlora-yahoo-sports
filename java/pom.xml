@@ -8,7 +8,7 @@
   <version>0.1.0</version>
   <packaging>jar</packaging>
   <name>Crawlora Yahoo Sports Java Client</name>
-  <description>Java client for Crawlora's hosted Yahoo Sports API, with league, team, player, game, schedule, standings, rankings, and fantasy sports data. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted Yahoo Sports API. Access league, team, player, game, schedule, standings, rankings, and fantasy sports data. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=yahoo-sports-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=yahoo-sports-java-organization-homepage</organizationUrl></developer></developers>
